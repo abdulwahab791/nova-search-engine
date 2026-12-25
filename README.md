@@ -1,4 +1,3 @@
-# nova-search-engine
 <!DOCTYPE html>
 <html lang="en">
 <head>
